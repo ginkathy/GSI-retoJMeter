@@ -1,0 +1,34 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 120,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 317.17500000000007,
+    "medianResTime" : 293.0,
+    "minResTime" : 285.0,
+    "maxResTime" : 963.0,
+    "pct1ResTime" : 394.20000000000005,
+    "pct2ResTime" : 415.6499999999999,
+    "pct3ResTime" : 851.0699999999957,
+    "throughput" : 5.218979689470708,
+    "receivedKBytesPerSec" : 4.535772436176228,
+    "sentKBytesPerSec" : 1.2068890531901013
+  },
+  "Login Request FakestoreAPI" : {
+    "transaction" : "Login Request FakestoreAPI",
+    "sampleCount" : 120,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 317.17500000000007,
+    "medianResTime" : 293.0,
+    "minResTime" : 285.0,
+    "maxResTime" : 963.0,
+    "pct1ResTime" : 394.20000000000005,
+    "pct2ResTime" : 415.6499999999999,
+    "pct3ResTime" : 851.0699999999957,
+    "throughput" : 5.218979689470708,
+    "receivedKBytesPerSec" : 4.535772436176228,
+    "sentKBytesPerSec" : 1.2068890531901013
+  }
+}

@@ -1,0 +1,1 @@
+Archivo JMX universal, abierto en múltiples versiones de JMeter sin errores.
